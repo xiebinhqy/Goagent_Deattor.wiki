@@ -4,4 +4,4 @@ Welcome to the Goagent_Deattor wiki!
 永久免费。不用安装，无需设置，解压后使用。稳定、流畅、高速，长期更新。
 
 
-https://raw.githubusercontent.com/Alvin9999/pac2/master/%E5%9B%BE%E6%A0%87.PNG
+*介绍*：GoAgent版、GoProxy版、GoGo翻墙软件、PAC版适合windows操作系统，比如：Xp、win7、win8、win10系统。浏览器自带翻译插件和YouTube视频下载脚本，方便且实用。压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（7z解压软件下载地址）。某些杀毒软件（360、腾讯管家等）可能会误报（干扰翻墙），请添加为信任或白名单使用或退出杀软，以保证翻墙上网的顺利，如果翻墙程序被删了，需要重新解压才行。
